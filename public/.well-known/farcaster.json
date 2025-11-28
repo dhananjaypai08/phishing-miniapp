@@ -1,0 +1,12 @@
+{
+  "miniapp": {
+    "version": "1",
+    "name": "URL Safety Checker",
+    "iconUrl": "https://yourdomain.com/icon.png",
+    "homeUrl": "https://yourdomain.com",
+    "splashImageUrl": "https://yourdomain.com/splash.png",
+    "splashBackgroundColor": "#ffffff",
+    "heroImageUrl": "https://yourdomain.com/hero.png",
+    "tagline": "Verify URLs with ChainPatrol"
+  }
+}
